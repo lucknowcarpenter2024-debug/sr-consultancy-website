@@ -1,7 +1,7 @@
 export const site = {
   name: "SR Consultancy",
   tagline: "Pre Engineered Building Solution",
-  url: "https://srconsultancy.in", // PLACEHOLDER: change to the real domain before launch
+  url: "https://sr-consultancy.in",
   phone: "+91 94521 57274",
   phoneHref: "tel:+919452157274",
   whatsapp: "919452157274",
