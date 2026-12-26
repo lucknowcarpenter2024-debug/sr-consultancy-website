@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SR Consultancy | PEB Design &amp; Steel Detailing Support, Lucknow</title>
+<meta name="description" content="SR Consultancy gives PEB structural design support, GA drawings, Tekla Structures 3D modelling, shop, connection and erection drawings, and MTO / BOQ support for PEB manufacturers, contractors and fabricators.">
+<meta property="og:title" content="SR Consultancy | Pre Engineered Building Solution">
+<meta property="og:description" content="PEB design and detailing support: GA drawings, Tekla 3D models, shop, connection and erection drawings, MTO and BOQ.">
+<meta property="og:image" content="assets/steel-frame-site.webp">
+<meta name="theme-color" content="#0B2F6B">
+<link rel="icon" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,500;1,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"SR Consultancy","slogan":"Pre Engineered Building Solution","telephone":"+91 9452157274","email":"srconsultance01@gmail.com","areaServed":"India","address":{"@type":"PostalAddress","addressLocality":"Lucknow","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"logo":"assets/logo.webp"}
+</script>
+<style>
+:root{
+  --navy:#0B2F6B; --navy-2:#123E85; --navy-deep:#071F49;
+  --orange:#F58220; --orange-2:#FF9A3D;
+  --ink:#0E1726; --line:#DCE3EE; --paper:#F6F8FC; --white:#fff;
+  --muted:#5B6678;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-weight:300;color:var(--ink);background:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-weight:500;line-height:1.2;color:var(--ink)}
+b,strong{font-weight:500}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);font-weight:500}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--orange)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:500;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-orange{background:var(--orange);color:#fff;box-shadow:0 10px 24px -10px rgba(245,130,32,.7)}
+.btn-orange:hover{background:var(--orange-2)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(6px)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn svg{width:18px;height:18px}
+
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(255,255,255,.96);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(10px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:10px;background:#fff;padding:6px 14px 6px 8px;border-radius:12px}
+.brand-mark{width:84px;height:40px;background:url(assets/logo.webp) no-repeat;background-size:89px 89px;background-position:-2px -12px}
+.brand-text{display:flex;flex-direction:column;line-height:1.1}
+.brand-text b{color:var(--navy);font-size:17px}
+.brand-text small{color:var(--muted);font-size:10.5px;font-style:italic}
+.menu{display:flex;gap:30px;align-items:center}
+.menu a{font-size:15px;color:#fff;font-weight:300;position:relative}
+header.solid .menu a{color:var(--ink)}
+.menu a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--orange);transition:width .25s}
+.menu a:not(.btn):hover::after{width:100%}
+.menu .btn{color:#fff!important;padding:11px 20px}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto;transition:.3s}
+header.solid .burger span{background:var(--navy)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;color:#fff;background:var(--navy-deep)}
+.hero-bg{position:absolute;inset:-12% 0 -12% 0;background:url(assets/steel-frame-site.webp) center/cover no-repeat;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(7,31,73,.95) 0%,rgba(11,47,107,.82) 45%,rgba(11,47,107,.35) 100%)}
+.hero-grid{position:absolute;inset:-20% 0;z-index:1;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:48px 48px;will-change:transform}
+.hero-lines{position:absolute;right:-4%;bottom:6%;width:52%;z-index:1;opacity:.5;will-change:transform}
+.hero-content{position:relative;z-index:2;padding:130px 0 90px;max-width:720px}
+.hero h1{color:#fff;font-size:clamp(36px,5.4vw,64px);margin:18px 0 20px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p.lead{font-size:clamp(16px,1.6vw,19px);color:rgba(255,255,255,.86);max-width:580px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:44px}
+.hero-tags span{font-size:13px;padding:7px 14px;border:1px solid rgba(255,255,255,.28);border-radius:999px;color:rgba(255,255,255,.85)}
+.scroll-cue{position:absolute;z-index:2;left:50%;bottom:26px;transform:translateX(-50%);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.7);display:flex;flex-direction:column;align-items:center;gap:8px}
+.scroll-cue i{width:2px;height:38px;background:linear-gradient(var(--orange),transparent);animation:cue 1.8s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- intro strip ---------- */
+.strip{background:var(--orange);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0}
+.strip-track{display:inline-flex;gap:46px;animation:marquee 32s linear infinite;font-weight:500;font-size:15px}
+.strip-track span::before{content:"◆";margin-right:46px;opacity:.6;font-size:10px;vertical-align:middle}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- section base ---------- */
+section{position:relative}
+.sec{padding:110px 0}
+.sec-head{max-width:680px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(28px,3.6vw,44px);margin:14px 0 14px}
+.sec-head p{color:var(--ink);font-size:17px}
+
+/* ---------- build journey (sticky scroll) ---------- */
+.build{background:var(--paper);height:780vh}
+.build-sticky{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:20px;padding:76px 4vw 0}
+.build-sticky::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#E3E9F3 1px,transparent 1px),linear-gradient(90deg,#E3E9F3 1px,transparent 1px);background-size:32px 32px;opacity:.7;pointer-events:none}
+.build-head{position:absolute;top:96px;left:4vw;z-index:2}
+.build-head h2{font-size:clamp(22px,2.4vw,32px);margin-top:8px}
+.stage{position:relative;height:100%;display:flex;align-items:center;justify-content:center;z-index:1}
+.stage svg{width:100%;height:auto;max-height:78vh;overflow:visible}
+.stage .ln{fill:none;stroke-linecap:round;stroke-dasharray:1 1;stroke-dashoffset:1}
+.stage .pl{opacity:0}
+.stage .lbl{font-family:Poppins,sans-serif;font-size:13px;fill:var(--navy);font-weight:500;opacity:0}
+.hud{position:absolute;left:4vw;bottom:34px;z-index:2;display:flex;gap:26px;font-size:13px;color:var(--muted)}
+.hud b{display:block;font-size:22px;color:var(--navy)}
+.panel{position:relative;z-index:2;padding-right:2vw}
+.step-count{display:flex;align-items:baseline;gap:8px;color:var(--muted);font-size:14px}
+.step-count b{font-size:56px;color:var(--orange);line-height:1}
+.steps-text{position:relative;min-height:330px;margin-top:10px}
+.st{position:absolute;inset:0;opacity:0;transform:translateY(24px);transition:opacity .45s,transform .45s;pointer-events:none}
+.st.on{opacity:1;transform:none;pointer-events:auto}
+.st h3{font-size:clamp(24px,2.4vw,32px);margin-bottom:12px}
+.st p{font-size:16px;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{font-size:13px;padding:7px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--navy);display:inline-flex;align-items:center;gap:6px}
+.chips span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.rail{display:flex;gap:6px;margin-top:26px}
+.rail i{flex:1;height:4px;border-radius:4px;background:#D6DEEA;overflow:hidden;position:relative}
+.rail i::after{content:"";position:absolute;inset:0;background:var(--orange);transform:scaleX(var(--f,0));transform-origin:left}
+.rail-names{display:flex;justify-content:space-between;margin-top:8px;font-size:11px;color:var(--muted)}
+.rail-names span.on{color:var(--navy);font-weight:500}
+
+/* ---------- services ---------- */
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;transition:transform .3s,box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
+.svc::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--orange);transition:width .35s}
+.svc:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(11,47,107,.35);border-color:transparent}
+.svc:hover::after{width:100%}
+.svc-ico{width:52px;height:52px;border-radius:14px;background:#EEF3FB;display:grid;place-items:center;margin-bottom:20px}
+.svc-ico svg{width:28px;height:28px;stroke:var(--navy);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:18px;margin-bottom:8px}
+.svc p{font-size:14.5px;color:var(--ink)}
+.svc .num{position:absolute;top:22px;right:22px;font-size:13px;color:#B5C0D3}
+
+/* ---------- parallax band ---------- */
+.band{position:relative;height:78vh;min-height:460px;overflow:hidden;display:flex;align-items:center;color:#fff}
+.band-bg{position:absolute;inset:-18% 0;background-size:cover;background-position:center;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,31,73,.92),rgba(7,31,73,.55) 60%,rgba(7,31,73,.2))}
+.band .wrap{position:relative;z-index:2}
+.band h2{color:#fff;font-size:clamp(28px,4vw,50px);max-width:680px;margin:14px 0 18px}
+.band p{max-width:540px;color:rgba(255,255,255,.88);font-size:17px}
+.band-float{position:absolute;z-index:2;right:6vw;bottom:12%;background:#fff;color:var(--ink);border-radius:16px;padding:18px 22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);will-change:transform;max-width:260px}
+.band-float b{display:block;color:var(--navy);font-size:15px;margin-bottom:4px}
+.band-float span{font-size:13px}
+
+/* ---------- process ---------- */
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.process::before{content:"";position:absolute;top:34px;left:10%;right:10%;height:2px;background:repeating-linear-gradient(90deg,var(--line) 0 10px,transparent 10px 18px)}
+.pstep{text-align:center;padding:0 14px;position:relative}
+.pdot{width:68px;height:68px;border-radius:50%;background:#fff;border:2px solid var(--line);display:grid;place-items:center;margin:0 auto 22px;font-size:20px;font-weight:500;color:var(--navy);position:relative;z-index:1;transition:.3s}
+.pstep:hover .pdot{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pstep h4{font-size:17px;margin-bottom:8px}
+.pstep p{font-size:14px}
+
+/* ---------- audience ---------- */
+.aud{background:var(--navy);color:#fff;overflow:hidden}
+.aud h2,.aud h3{color:#fff}
+.aud .sec-head p{color:rgba(255,255,255,.85)}
+.aud-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.aud-card{border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:30px 24px;background:rgba(255,255,255,.04);transition:background .3s,transform .3s}
+.aud-card:hover{background:rgba(255,255,255,.09);transform:translateY(-4px)}
+.aud-card .k{font-size:13px;color:var(--orange);font-weight:500;letter-spacing:.1em}
+.aud-card h3{font-size:20px;margin:12px 0 10px}
+.aud-card p{font-size:14.5px;color:rgba(255,255,255,.82)}
+.aud-deco{position:absolute;right:-120px;top:-60px;width:520px;opacity:.08;pointer-events:none;will-change:transform}
+
+/* ---------- why / tekla split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split-img{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:1/1}
+.split-img img{width:100%;height:118%;object-fit:cover;will-change:transform}
+.split-badge{position:absolute;left:20px;bottom:20px;background:#fff;border-radius:14px;padding:14px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.split-badge i{width:40px;height:40px;border-radius:10px;background:var(--orange);display:grid;place-items:center}
+.split-badge i svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.6}
+.split-badge b{display:block;font-size:15px;color:var(--navy)}
+.split-badge span{font-size:12.5px}
+.ticks{list-style:none;margin-top:26px;display:grid;gap:14px}
+.ticks li{display:flex;gap:14px;align-items:flex-start;font-size:16px}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/13px no-repeat}
+
+/* ---------- contact ---------- */
+.contact{background:var(--paper)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
+.c-card{background:var(--navy);color:#fff;border-radius:24px;padding:40px 36px;position:relative;overflow:hidden}
+.c-card h2{color:#fff;font-size:clamp(26px,3vw,36px);margin:12px 0 14px}
+.c-card p{color:rgba(255,255,255,.85)}
+.c-line{display:flex;align-items:center;gap:16px;margin-top:22px;padding:16px;border-radius:14px;background:rgba(255,255,255,.07);transition:background .2s}
+.c-line:hover{background:rgba(255,255,255,.14)}
+.c-line i{width:46px;height:46px;border-radius:12px;background:var(--orange);display:grid;place-items:center;flex:none}
+.c-line i svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.c-line small{display:block;font-size:12px;color:rgba(255,255,255,.7)}
+.c-line b{font-size:16px;word-break:break-all}
+.c-card .deco{position:absolute;right:-60px;bottom:-60px;width:260px;opacity:.12}
+form.quote{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px}
+form.quote h3{font-size:22px;margin-bottom:6px}
+form.quote > p{font-size:14.5px;margin-bottom:22px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+.f label{font-size:13px;font-weight:500;color:var(--ink)}
+.f input,.f select,.f textarea{font-family:inherit;font-weight:300;font-size:15px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#FBFCFE;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--navy);box-shadow:0 0 0 3px rgba(11,47,107,.1)}
+.f textarea{resize:vertical;min-height:110px}
+.f-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.f-note{font-size:12.5px;color:var(--muted);margin-top:12px}
+
+/* ---------- footer ---------- */
+footer{background:var(--navy-deep);color:rgba(255,255,255,.8);padding:70px 0 30px}
+.f-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+.f-logo{background:#fff;border-radius:16px;padding:10px;width:170px}
+footer h4{color:#fff;font-size:16px;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:10px;font-size:14.5px}
+footer a:hover{color:var(--orange)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
+.tags span{font-size:12px;color:rgba(255,255,255,.55)}
+.copy{margin-top:20px;font-size:13px;color:rgba(255,255,255,.5);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* floating whatsapp */
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);transition:transform .2s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  .services-grid,.aud-grid{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:1fr;gap:28px}
+  .process::before{display:none}
+  .pstep{display:grid;grid-template-columns:68px 1fr;gap:18px;text-align:left;align-items:center}
+  .pdot{margin:0}
+  .split,.contact-grid{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .menu{position:fixed;inset:76px 0 auto 0;flex-direction:column;background:#fff;padding:26px;gap:20px;box-shadow:0 20px 30px -20px rgba(0,0,0,.3);transform:translateY(-130%);transition:transform .35s}
+  .menu.open{transform:none}
+  .menu a{color:var(--ink)!important}
+  .burger{display:block}
+  .build-sticky{grid-template-columns:1fr;grid-template-rows:auto 1fr auto;padding:70px 5vw 18px;gap:0;align-content:start}
+  .build-head{position:relative;top:auto;left:auto;padding-top:14px}
+  .build-head h2{font-size:20px}
+  .stage{height:auto}
+  .stage svg{max-height:40vh}
+  .hud{display:none}
+  .panel{padding:0}
+  .step-count b{font-size:36px}
+  .steps-text{min-height:210px;margin-top:4px}
+  .st h3{font-size:21px;margin-bottom:6px}
+  .st p{font-size:14.5px}
+  .chips{margin-top:12px}
+  .rail{margin-top:12px}
+  .rail-names{display:none}
+}
+@media (max-width:600px){
+  .services-grid,.aud-grid,.fgrid,.f-grid{grid-template-columns:1fr}
+  .sec{padding:80px 0}
+  .band-float{display:none}
+  .brand-text small{display:none}
+  form.quote,.c-card{padding:26px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .strip-track{animation:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="top">
+  <div class="wrap nav">
+    <a href="#" class="brand" aria-label="SR Consultancy home">
+      <span class="brand-mark" role="img" aria-label="SR Consultancy logo"></span>
+      <span class="brand-text"><b>SR Consultancy</b><small>Pre Engineered Building Solution</small></span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#services">Services</a>
+      <a href="#build">How we build</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+919452157274" class="btn btn-orange">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        Call 94521 57274</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg" data-px="0.35"></div>
+  <div class="hero-grid" data-px="0.15"></div>
+  <svg class="hero-lines" data-px="-0.12" viewBox="0 0 600 360" fill="none" stroke="#fff" stroke-width="1.2" aria-hidden="true">
+    <path d="M20 300 L20 150 L300 40 L580 150 L580 300"/>
+    <path d="M90 300 L90 123 M160 300 L160 96 M230 300 L230 68 M370 300 L370 68 M440 300 L440 96 M510 300 L510 123 M300 300 L300 40"/>
+    <path d="M20 150 L90 300 M90 123 L20 300 M510 123 L580 300 M580 150 L510 300" stroke-dasharray="4 5"/>
+    <path d="M0 320 H600" stroke="#F58220" stroke-width="2"/>
+    <path d="M20 340 H580 M20 334 V346 M580 334 V346" stroke-width=".8"/>
+  </svg>
+  <div class="wrap hero-content">
+    <span class="eyebrow">PEB Design &amp; Detailing Support</span>
+    <h1>Your Project. Our Design Expertise. <em>Stronger Structures.</em></h1>
+    <p class="lead">Reliable Pre-Engineered Building design and detailing support, from the first GA drawing to the last erection sheet, so your steel structure projects go up right the first time.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-orange">Get a quote
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://wa.me/919452157274" target="_blank" rel="noopener" class="btn btn-ghost">Chat on WhatsApp</a>
+    </div>
+    <div class="hero-tags">
+      <span>Tekla Structures 3D</span><span>GA Drawings</span><span>Shop &amp; Fabrication</span><span>Erection Drawings</span><span>MTO &amp; BOQ</span>
+    </div>
+  </div>
+  <div class="scroll-cue">Scroll<i></i></div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-track">
+    <span>PEB Structural Design</span><span>General Arrangement Drawings</span><span>Tekla Structures 3D Modelling</span><span>Shop &amp; Fabrication Drawings</span><span>Connection Detailing</span><span>Erection Drawings</span><span>MTO &amp; BOQ Support</span><span>Anchor Bolt Drawings</span>
+    <span>PEB Structural Design</span><span>General Arrangement Drawings</span><span>Tekla Structures 3D Modelling</span><span>Shop &amp; Fabrication Drawings</span><span>Connection Detailing</span><span>Erection Drawings</span><span>MTO &amp; BOQ Support</span><span>Anchor Bolt Drawings</span>
+  </div>
+</div>
+
+<!-- ============ BUILD JOURNEY ============ -->
+<section class="build" id="build">
+  <div class="build-sticky">
+    <div class="build-head">
+      <span class="eyebrow">How a PEB comes to life</span>
+      <h2>Scroll to build it, step by step</h2>
+    </div>
+
+    <div class="stage">
+      <svg id="peb" role="img" aria-label="A pre-engineered steel building drawn step by step: foundation, columns, rafters, bracing, purlins and girts, sheeting, handover"></svg>
+    </div>
+
+    <div class="panel">
+      <div class="step-count"><b id="stepNo">01</b><span>/ 07</span></div>
+      <div class="steps-text" id="stepsText"></div>
+      <div class="rail" id="rail"></div>
+      <div class="rail-names" id="railNames"></div>
+    </div>
+
+    <div class="hud">
+      <div><b id="hudMembers">0</b>members placed</div>
+      <div><b id="hudStage">Foundation</b>stage</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Our Services</span>
+      <h2>Everything your PEB project needs on paper, before steel is cut</h2>
+      <p>One team for design support, 3D modelling and every drawing your factory and site crew need.</p>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- ============ PARALLAX BAND 1 ============ -->
+<section class="band">
+  <div class="band-bg" data-px="0.25" style="background-image:url(assets/tekla-screen.webp)"></div>
+  <div class="wrap">
+    <span class="eyebrow">Tekla Structures 3D Modelling</span>
+    <h2>Every member, bolt and plate, checked in 3D before steel is cut.</h2>
+    <p>We build the full model first, so clashes, missing members and wrong connections are caught on screen and not on site.</p>
+  </div>
+  <div class="band-float" data-px="-0.18">
+    <b>Model → Drawings → Site</b>
+    <span>Shop, connection and erection drawings all come from the same model, so they always match.</span>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">How we work</span>
+      <h2>A simple process, from your brief to final drawings</h2>
+    </div>
+    <div class="process">
+      <div class="pstep rv"><div class="pdot">1</div><div><h4>Share your brief</h4><p>Send the building size, loads, site layout and any drawings you have.</p></div></div>
+      <div class="pstep rv"><div class="pdot">2</div><div><h4>Design &amp; model</h4><p>We do the design support and build the Tekla 3D model.</p></div></div>
+      <div class="pstep rv"><div class="pdot">3</div><div><h4>Review drawings</h4><p>You get GA and detail drawings to check with your team.</p></div></div>
+      <div class="pstep rv"><div class="pdot">4</div><div><h4>Revise</h4><p>We make your changes and keep the model and drawings in step.</p></div></div>
+      <div class="pstep rv"><div class="pdot">5</div><div><h4>Final issue</h4><p>Final shop, erection drawings and MTO / BOQ, ready for fabrication.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AUDIENCE ============ -->
+<section class="sec aud">
+  <svg class="aud-deco" data-px="0.2" viewBox="0 0 400 300" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true">
+    <path d="M20 280 V120 L200 40 L380 120 V280 M80 280 V93 M140 280 V67 M260 280 V67 M320 280 V93 M200 280 V40 M20 120 L80 280 M80 93 L20 280"/>
+  </svg>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Who we work with</span>
+      <h2>Design support for every team in the PEB chain</h2>
+      <p>Whether you make, supply or erect steel buildings, we fit in with the way you already work.</p>
+    </div>
+    <div class="aud-grid">
+      <div class="aud-card rv"><span class="k">01</span><h3>PEB Manufacturers</h3><p>Extra design and detailing hands when orders pile up, with drawings ready for your production line.</p></div>
+      <div class="aud-card rv"><span class="k">02</span><h3>Contractors</h3><p>GA, anchor bolt and erection drawings that keep the foundation and steel teams in sync.</p></div>
+      <div class="aud-card rv"><span class="k">03</span><h3>Fabricators</h3><p>Clear shop and fabrication drawings with full part marks, plus MTO for buying steel.</p></div>
+      <div class="aud-card rv"><span class="k">04</span><h3>Construction Companies</h3><p>Design coordination and technical support from tender BOQ to site questions.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US SPLIT ============ -->
+<section class="sec">
+  <div class="wrap split">
+    <div class="split-img rv">
+      <img src="assets/laptop-model.webp" alt="3D steel frame model on a laptop beside drawings and a safety helmet" data-px="0.08" loading="lazy">
+      <div class="split-badge"><i><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg></i><div><b>Quality-driven</b><span>engineering solutions</span></div></div>
+    </div>
+    <div class="rv">
+      <span class="eyebrow">Why SR Consultancy</span>
+      <h2 style="font-size:clamp(28px,3.4vw,42px);margin:14px 0 16px">Drawings your factory and site crew can trust</h2>
+      <p style="font-size:17px">We focus only on PEB and steel structures, so we know what a fabricator needs on a sheet and what an erection crew needs on site.</p>
+      <ul class="ticks">
+        <li>One Tekla model drives every drawing, so nothing goes out of step</li>
+        <li>Connection and anchor bolt details made with erection in mind</li>
+        <li>Material take-off and BOQ straight from the model</li>
+        <li>Quick changes and clear talk with your design team</li>
+      </ul>
+      <a href="#contact" class="btn btn-navy" style="margin-top:30px">Discuss your project</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARALLAX BAND 2 ============ -->
+<section class="band" style="height:62vh">
+  <div class="band-bg" data-px="0.28" style="background-image:url(assets/laptop-model.webp)"></div>
+  <div class="wrap">
+    <span class="eyebrow">Your partner in steel</span>
+    <h2>Let's Build Something Stronger Together!</h2>
+    <a href="#contact" class="btn btn-orange" style="margin-top:10px">Get in touch</a>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="c-card rv">
+      <span class="eyebrow">Contact</span>
+      <h2>Get professional PEB design &amp; detailing support</h2>
+      <p>Tell us about your project. We'll get back to you with how we can help.</p>
+      <a class="c-line" href="tel:+919452157274"><i><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>Call us</small><b>+91 94521 57274</b></span></a>
+      <a class="c-line" href="mailto:srconsultance01@gmail.com"><i><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></i><span><small>Email</small><b>srconsultance01@gmail.com</b></span></a>
+      <a class="c-line" href="https://wa.me/919452157274" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></i><span><small>WhatsApp</small><b>Chat with us</b></span></a>
+      <a class="c-line" href="#contact"><i><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small>Based in</small><b>Lucknow, Uttar Pradesh</b></span></a>
+      <svg class="deco" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="3"><path d="M10 190V80L100 20l90 60v110M50 190V53M150 190V53M100 190V20"/></svg>
+    </div>
+
+    <form class="quote rv" id="quoteForm" novalidate>
+      <h3>Request a quote</h3>
+      <p>Fill this in and send it on WhatsApp or by email. It opens with your details already typed.</p>
+      <div class="fgrid">
+        <div class="f"><label for="qName">Your name</label><input id="qName" required autocomplete="name"></div>
+        <div class="f"><label for="qCompany">Company</label><input id="qCompany" autocomplete="organization"></div>
+        <div class="f"><label for="qPhone">Phone</label><input id="qPhone" type="tel" autocomplete="tel"></div>
+        <div class="f"><label for="qType">You are a</label>
+          <select id="qType"><option>PEB Manufacturer</option><option>Contractor</option><option>Fabricator</option><option>Construction Company</option><option>Other</option></select></div>
+        <div class="f full"><label for="qNeed">Service needed</label>
+          <select id="qNeed"><option>Complete design &amp; detailing package</option><option>PEB Structural Design Support</option><option>GA Drawings</option><option>Tekla Structures 3D Modelling</option><option>Shop &amp; Fabrication Drawings</option><option>Connection &amp; Detailing Drawings</option><option>Erection Drawings</option><option>MTO &amp; BOQ Support</option></select></div>
+        <div class="f full"><label for="qMsg">About the project</label><textarea id="qMsg" placeholder="Building size, location, timeline…"></textarea></div>
+      </div>
+      <div class="f-actions">
+        <button type="button" class="btn btn-orange" id="sendWa">Send on WhatsApp</button>
+        <button type="button" class="btn btn-navy" id="sendMail">Send by email</button>
+      </div>
+      <p class="f-note" id="fNote">Nothing is stored on this website.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img class="f-logo" src="assets/logo.webp" alt="SR Consultancy, Pre Engineered Building Solution" loading="lazy">
+        <p style="margin-top:18px;max-width:320px;font-size:14.5px">PEB design and detailing support for manufacturers, contractors, fabricators and construction companies.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">PEB Structural Design</a></li>
+          <li><a href="#services">GA &amp; Anchor Bolt Drawings</a></li>
+          <li><a href="#services">Tekla 3D Modelling</a></li>
+          <li><a href="#services">Shop, Connection &amp; Erection Drawings</a></li>
+          <li><a href="#services">MTO &amp; BOQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919452157274">+91 94521 57274</a></li>
+          <li><a href="mailto:srconsultance01@gmail.com">srconsultance01@gmail.com</a></li>
+          <li><a href="https://wa.me/919452157274" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li>Lucknow, Uttar Pradesh</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tags">
+      <span>#PEB</span><span>#PEBDesign</span><span>#SteelStructure</span><span>#StructuralEngineering</span><span>#TeklaStructures</span><span>#SteelDetailing</span><span>#PEBConsultancy</span><span>#StructuralDesign</span><span>#FabricationDrawings</span><span>#EngineeringSolutions</span><span>#LucknowPEB</span><span>#PEBGAD</span><span>#AnchorBoltDrawing</span>
+    </div>
+    <div class="copy"><span>© <span id="yr"></span> SR Consultancy. All rights reserved.</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/919452157274" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg>
+</a>
+
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  /* ---------------- header + menu ---------------- */
+  var header = document.querySelector("header");
+  var menu = document.getElementById("menu");
+  document.getElementById("burger").addEventListener("click", function(){ menu.classList.toggle("open"); header.classList.add("solid"); });
+  menu.addEventListener("click", function(e){ if (e.target.closest("a")) menu.classList.remove("open"); });
+
+  /* ---------------- services ---------------- */
+  var ICON = {
+    design:'<path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/><path d="M12 4v5"/>',
+    ga:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9M15 9v12"/>',
+    tekla:'<path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/>',
+    shop:'<path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/><path d="M9 13h6M9 17h4"/>',
+    conn:'<rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="9" r="1.4"/><circle cx="15" cy="9" r="1.4"/><circle cx="9" cy="15" r="1.4"/><circle cx="15" cy="15" r="1.4"/>',
+    erect:'<path d="M4 21V4h9"/><path d="M13 4l7 3M13 4v5"/><path d="M13 9l-2 3h4z"/><path d="M2 21h20"/>',
+    mto:'<path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h6"/>',
+    coord:'<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>'
+  };
+  var SERVICES = [
+    ["design","PEB Structural Design Support","Frame design support for main frames, end walls, bracing and secondary members."],
+    ["ga","General Arrangement (GA) Drawings","Plans, elevations, sections and anchor bolt layouts for approval and site."],
+    ["tekla","Tekla Structures 3D Modelling","A full 3D model of every member, plate and bolt, ready to make drawings from."],
+    ["shop","Shop & Fabrication Drawings","Part and assembly drawings with sizes, cuts and holes for your workshop."],
+    ["conn","Connection & Detailing Drawings","End plates, base plates, splices and bracing connections, detailed clearly."],
+    ["erect","Erection Drawings","Marked layouts that show the crew which piece goes where, and in what order."],
+    ["mto","Material Take-Off & BOQ","Steel quantities, bolts and sheeting from the model, for buying and tenders."],
+    ["coord","Design Coordination & Support","We work with your design, factory and site teams until the job is done."]
+  ];
+  document.getElementById("servicesGrid").innerHTML = SERVICES.map(function(s,i){
+    return '<article class="svc rv"><span class="num">0'+(i+1)+'</span><div class="svc-ico"><svg viewBox="0 0 24 24">'+ICON[s[0]]+'</svg></div><h3>'+s[1].replace("&","&amp;")+'</h3><p>'+s[2]+'</p></article>';
+  }).join("");
+
+  /* ---------------- build journey data ---------------- */
+  var STEPS = [
+    {short:"Foundation", t:"Site & anchor bolts", p:"It starts on paper. From your site layout, building size and loads we prepare the General Arrangement and Anchor Bolt drawings, so the foundations and bolts are ready and in the right place before any steel arrives.", c:["GA Drawings","Anchor Bolt Plan","Column grid layout"]},
+    {short:"Columns", t:"Main columns go up", p:"Tapered or straight columns are sized in the design stage. Base plates, stiffeners and bolt patterns are worked out to match the anchor bolts already cast on site.", c:["Structural design support","Base plate details"]},
+    {short:"Rafters", t:"Rafters complete the frames", p:"Each column and rafter pair makes one portal frame. We model them in Tekla Structures with their haunch and ridge connections, so every bolt hole lines up.", c:["Tekla 3D model","End plate connections"]},
+    {short:"Bracing", t:"Bracing locks it steady", p:"Roof and wall bracing hold the frames against wind and keep them square. We lay out the bracing bays and detail each connection.", c:["Bracing layout","Connection details"]},
+    {short:"Purlins", t:"Purlins & girts", p:"Z and C purlins on the roof, girts on the walls. These secondary members come with shop and fabrication drawings, and every piece is counted in the material take-off.", c:["Shop & fabrication drawings","MTO & BOQ"]},
+    {short:"Sheeting", t:"Roof & wall sheeting", p:"Sheeting, trims and flashing close the building in. Erection drawings show the crew which piece goes where, and in what order.", c:["Sheeting layout","Erection drawings"]},
+    {short:"Handover", t:"Ready for handover", p:"Doors, skylights and the ridge vent finish the building. All along, we stay on hand for design changes, questions from site and final drawing revisions.", c:["Design coordination","Technical support","As-built revisions"]}
+  ];
+  var N = STEPS.length;
+  document.getElementById("stepsText").innerHTML = STEPS.map(function(s,i){
+    return '<div class="st'+(i===0?' on':'')+'"><h3>'+s.t+'</h3><p>'+s.p+'</p><div class="chips">'+s.c.map(function(c){return '<span>'+c.replace("&","&amp;")+'</span>';}).join("")+'</div></div>';
+  }).join("");
+  document.getElementById("rail").innerHTML = STEPS.map(function(){return "<i></i>";}).join("");
+  document.getElementById("railNames").innerHTML = STEPS.map(function(s){return "<span>"+s.short+"</span>";}).join("");
+
+  /* ---------------- isometric PEB model ---------------- */
+  var L = 36, W = 20, H = 7, R = 9.4, BAY = 6, NB = L / BAY;
+  var S = 14;
+  function P(x,y,z){ return [ (x - z) * 0.866 * S, ((x + z) * 0.5 - y) * S ]; }
+  function pt(a){ var q = P(a[0],a[1],a[2]); return q[0].toFixed(1)+","+q[1].toFixed(1); }
+
+  var items = [];   // {step, kind:'ln'|'pl'|'lbl', svg, member}
+  function line(step, a, b, color, w, member, dash){
+    items.push({step:step, kind:"ln", member:!!member,
+      svg:'<polyline class="ln" pathLength="1" points="'+pt(a)+' '+pt(b)+'" stroke="'+color+'" stroke-width="'+w+'"'+(dash?' data-dash="1"':'')+'/>'});
+  }
+  function poly(step, pts, fill, stroke, op){
+    items.push({step:step, kind:"pl", op:op==null?1:op,
+      svg:'<polygon class="pl" points="'+pts.map(pt).join(" ")+'" fill="'+fill+'" stroke="'+(stroke||"none")+'" stroke-width="0.8" stroke-linejoin="round"/>'});
+  }
+  function label(step, at, text, anchor){
+    var q = P(at[0],at[1],at[2]);
+    items.push({step:step, kind:"lbl", svg:'<text class="lbl" x="'+q[0].toFixed(1)+'" y="'+q[1].toFixed(1)+'" text-anchor="'+(anchor||"middle")+'">'+text+'</text>'});
+  }
+  function roofY(z){ return z <= W/2 ? H + (R-H) * (z/(W/2)) : H + (R-H) * ((W-z)/(W/2)); }
+
+  var NAVY="#0B2F6B", STEEL="#1E4E9C", OR="#F58220", GREY="#9AA8BE";
+  var frames = []; for (var i=0;i<=NB;i++) frames.push(i*BAY);
+
+  // --- step 0: slab, grid, pedestals, dims
+  poly(0, [[-1.5,0,-1.5],[L+1.5,0,-1.5],[L+1.5,0,W+1.5],[-1.5,0,W+1.5]], "#E9EEF6", "#B9C6DA");
+  frames.forEach(function(x){ line(0,[x,0,-3],[x,0,W+3],GREY,0.8,false,true); });
+  [0,W].forEach(function(z){ line(0,[-3,0,z],[L+3,0,z],GREY,0.8,false,true); });
+  // dimensions
+  line(0,[0,0,W+4],[L,0,W+4],OR,1.2); line(0,[0,0,W+3.4],[0,0,W+4.6],OR,1.2); line(0,[L,0,W+3.4],[L,0,W+4.6],OR,1.2);
+  label(0,[L/2,0,W+6.2],"36.0 m  ·  6 bays @ 6.0 m");
+  line(0,[L+4,0,0],[L+4,0,W],OR,1.2); line(0,[L+3.4,0,0],[L+4.6,0,0],OR,1.2); line(0,[L+3.4,0,W],[L+4.6,0,W],OR,1.2);
+  label(0,[L+6.5,0,W/2],"20.0 m span","start");
+
+  // --- step 5 (far faces, drawn behind the frame): back wall + far end wall
+  poly(5, [[0,0,0],[L,0,0],[L,H,0],[0,H,0]], "#C9D6EA", "#9FB2CF", 1);
+  poly(5, [[0,0,0],[0,0,W],[0,H,W],[0,R,W/2],[0,H,0]], "#B7C7E0", "#9FB2CF", 1);
+
+  // pedestals (top + two visible faces)
+  function pedestal(x,z){
+    var a=0.55, h=0.7;
+    poly(0, [[x-a,h,z-a],[x+a,h,z-a],[x+a,h,z+a],[x-a,h,z+a]], "#D5DDEA","#8C9BB3");
+    poly(0, [[x-a,0,z+a],[x+a,0,z+a],[x+a,h,z+a],[x-a,h,z+a]], "#B8C4D6","#8C9BB3");
+    poly(0, [[x+a,0,z-a],[x+a,0,z+a],[x+a,h,z+a],[x+a,h,z-a]], "#A6B3C8","#8C9BB3");
+  }
+  frames.forEach(function(x){ pedestal(x,0); pedestal(x,W); });
+  [W/3, 2*W/3].forEach(function(z){ pedestal(0,z); pedestal(L,z); });
+
+  // --- back row columns z=0 + back girts + back wall bracing
+  frames.forEach(function(x){ line(1,[x,0.7,0],[x,H,0],NAVY,3.2,true); });
+  [2.4,4.8].forEach(function(y){ line(4,[0,y,0],[L,y,0],STEEL,1.3,true); });
+  [[0,BAY],[L-BAY,L]].forEach(function(b){ line(3,[b[0],0.7,0],[b[1],H,0],OR,1.4,true); line(3,[b[1],0.7,0],[b[0],H,0],OR,1.4,true); });
+
+  // end wall columns (wind columns) at x=0
+  [W/3,2*W/3].forEach(function(z){ line(1,[0,0.7,z],[0,roofY(z),z],NAVY,2.4,true); });
+
+  // --- rafters
+  frames.forEach(function(x){ line(2,[x,H,0],[x,R,W/2],NAVY,3,true); line(2,[x,R,W/2],[x,H,W],NAVY,3,true); });
+  label(2,[L+1.5,R+1.2,W/2],"Ridge","start");
+
+  // --- roof bracing (first + last bay), both slopes
+  [[0,BAY],[L-BAY,L]].forEach(function(b){
+    line(3,[b[0],H,0],[b[1],R,W/2],OR,1.4,true); line(3,[b[1],H,0],[b[0],R,W/2],OR,1.4,true);
+    line(3,[b[0],R,W/2],[b[1],H,W],OR,1.4,true); line(3,[b[1],R,W/2],[b[0],H,W],OR,1.4,true);
+  });
+
+  // --- purlins
+  for (var k=0;k<=5;k++){
+    var f=k/5;
+    line(4,[0,H+(R-H)*f,(W/2)*f],[L,H+(R-H)*f,(W/2)*f],STEEL,1.3,true);
+    if (k<5) line(4,[0,H+(R-H)*f,W-(W/2)*f],[L,H+(R-H)*f,W-(W/2)*f],STEEL,1.3,true);
+  }
+  // eave struts
+  line(2,[0,H,0],[L,H,0],NAVY,2.2,true);
+
+  // --- front row columns z=W + front girts + front bracing
+  frames.forEach(function(x){ line(1,[x,0.7,W],[x,H,W],NAVY,3.2,true); });
+  line(2,[0,H,W],[L,H,W],NAVY,2.2,true);
+  [2.4,4.8].forEach(function(y){ line(4,[0,y,W],[L,y,W],STEEL,1.3,true); });
+  [[0,BAY],[L-BAY,L]].forEach(function(b){ line(3,[b[0],0.7,W],[b[1],H,W],OR,1.4,true); line(3,[b[1],0.7,W],[b[0],H,W],OR,1.4,true); });
+  label(1,[L+1.2,H/2,W+0.5],"Eave 7.0 m","start");
+
+  // end wall x=L: wind columns + girts
+  [W/3,2*W/3].forEach(function(z){ line(1,[L,0.7,z],[L,roofY(z),z],NAVY,2.4,true); });
+  [2.4,4.8].forEach(function(y){ line(4,[0,y,0],[0,y,W],STEEL,1.3,true); line(4,[L,y,0],[L,y,W],STEEL,1.3,true); });
+
+  // --- step 5: roof sheets (cut-away: last bay left open) + front wall (two bays left open)
+  var RS = L - BAY;
+  poly(5, [[0,H,0],[RS,H,0],[RS,R,W/2],[0,R,W/2]], "#2D5FAE", "#1B4687", 0.96);
+  poly(5, [[0,R,W/2],[RS,R,W/2],[RS,H,W],[0,H,W]], "#3C70C2", "#1B4687", 0.96);
+  for (var xr=1.5; xr<RS; xr+=1.5){ line(5,[xr,H,W],[xr,R,W/2],"rgba(255,255,255,.28)",0.8); }
+  var FW = 4*BAY;
+  poly(5, [[0,1.2,W],[FW,1.2,W],[FW,H,W],[0,H,W]], "#E6ECF5", "#9FB2CF", 1);
+  poly(5, [[0,0,W],[FW,0,W],[FW,1.2,W],[0,1.2,W]], "#C3CCD9", "#9FB2CF", 1);
+  for (var xw=1; xw<FW; xw+=1){ line(5,[xw,1.2,W],[xw,H,W],"rgba(11,47,107,.14)",0.8); }
+  label(5,[FW/2,H+3.4,W+2],"Roof & wall cladding");
+
+  // --- step 6: handover details
+  poly(6, [[7,0,W],[12,0,W],[12,4.6,W],[7,4.6,W]], OR, "#C9650F", 1);
+  for (var yd=0.5; yd<4.6; yd+=0.5){ line(6,[7,yd,W],[12,yd,W],"rgba(255,255,255,.45)",0.8); }
+  poly(6, [[15,1.8,W],[21,1.8,W],[21,3,W],[15,3,W]], "#8FB4E8", "#1B4687", 1);
+  [[3,7],[15,19],[27,30]].forEach(function(s){
+    poly(6, [[s[0],H+(R-H)*0.35,W-(W/2)*0.35],[s[1],H+(R-H)*0.35,W-(W/2)*0.35],[s[1],H+(R-H)*0.7,W-(W/2)*0.7],[s[0],H+(R-H)*0.7,W-(W/2)*0.7]], "#CFE3FF", "#fff", 0.95);
+  });
+  line(6,[0,R+0.25,W/2],[RS,R+0.25,W/2],OR,3,true);
+  line(6,[0,H-0.1,W+0.3],[L,H-0.1,W+0.3],"#0B2F6B",2.2,true);
+  label(6,[9.5,5.8,W+0.5],"Roller shutter");
+  label(6,[RS/2,R+2.2,W/2],"Ridge vent · skylights");
+
+  // render
+  var svg = document.getElementById("peb");
+  svg.innerHTML = '<g id="g">'+items.map(function(it){return it.svg;}).join("")+'</g>';
+  var g = svg.firstChild, bb = g.getBBox(), pad = 30;
+  svg.setAttribute("viewBox", (bb.x-pad)+" "+(bb.y-pad)+" "+(bb.width+pad*2)+" "+(bb.height+pad*2));
+  var nodes = g.children;
+  items.forEach(function(it,i){ it.el = nodes[i]; });
+
+  // stagger index per step
+  var perStep = {}; items.forEach(function(it){ (perStep[it.step]=perStep[it.step]||[]).push(it); });
+  Object.keys(perStep).forEach(function(s){ var arr=perStep[s]; arr.forEach(function(it,i){ it.start = (+s) + 0.04 + 0.62*(i/arr.length); }); });
+  var totalMembers = items.filter(function(it){return it.member;}).length;
+
+  var buildSec = document.getElementById("build");
+  var stEls = document.querySelectorAll("#stepsText .st");
+  var railEls = document.querySelectorAll("#rail i");
+  var railNames = document.querySelectorAll("#railNames span");
+  var stepNo = document.getElementById("stepNo");
+  var hudM = document.getElementById("hudMembers"), hudS = document.getElementById("hudStage");
+  var lastStep = -1;
+
+  function clamp(v){ return v<0?0:v>1?1:v; }
+  function updateBuild(){
+    var r = buildSec.getBoundingClientRect();
+    var total = r.height - window.innerHeight;
+    var p = clamp(-r.top / total);
+    var sf = p * N * 1.02;           // a little hold at the end
+    var placed = 0;
+    for (var i=0;i<items.length;i++){
+      var it = items[i], t = reduce ? (sf >= it.step ? 1 : 0) : clamp((sf - it.start) / 0.3);
+      if (it.kind === "ln"){
+        if (it.el.getAttribute("data-dash")) { it.el.style.strokeDasharray = t>0.999 ? "0.012 0.012" : "1 1"; it.el.style.strokeDashoffset = t>0.999 ? 0 : (1-t); }
+        else it.el.style.strokeDashoffset = 1 - t;
+        if (it.member && t > 0.98) placed++;
+      } else if (it.kind === "pl"){
+        it.el.style.opacity = t * it.op;
+      } else {
+        it.el.style.opacity = t;
+      }
+    }
+    var step = Math.min(N-1, Math.floor(sf));
+    for (var j=0;j<railEls.length;j++){ railEls[j].style.setProperty("--f", clamp(sf - j)); }
+    hudM.textContent = placed + " / " + totalMembers;
+    if (step !== lastStep){
+      lastStep = step;
+      stEls.forEach(function(el,k){ el.classList.toggle("on", k===step); });
+      railNames.forEach(function(el,k){ el.classList.toggle("on", k===step); });
+      stepNo.textContent = ("0"+(step+1)).slice(-2);
+      hudS.textContent = STEPS[step].short;
+    }
+  }
+
+  /* ---------------- parallax ---------------- */
+  var pxEls = [].slice.call(document.querySelectorAll("[data-px]"));
+  function updateParallax(){
+    if (reduce) return;
+    var vh = window.innerHeight;
+    for (var i=0;i<pxEls.length;i++){
+      var el = pxEls[i], host = el.parentElement, r = host.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      var off = (r.top + r.height/2 - vh/2) * parseFloat(el.getAttribute("data-px"));
+      el.style.transform = "translate3d(0," + (-off).toFixed(1) + "px,0)";
+    }
+  }
+
+  var ticking = false;
+  function onScroll(){
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function(){
+      header.classList.toggle("solid", window.scrollY > 40);
+      updateBuild(); updateParallax(); ticking = false;
+    });
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  window.addEventListener("resize", onScroll);
+  onScroll();
+
+  /* ---------------- reveal on scroll ---------------- */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {threshold:0.15, rootMargin:"0px 0px -40px 0px"});
+  document.querySelectorAll(".rv").forEach(function(el,i){ el.style.transitionDelay = ((i%4)*80)+"ms"; io.observe(el); });
+
+  /* ---------------- quote form ---------------- */
+  function val(id){ return document.getElementById(id).value.trim(); }
+  function message(){
+    return "Hello SR Consultancy,\n\nName: "+val("qName")+"\nCompany: "+(val("qCompany")||"-")+"\nPhone: "+(val("qPhone")||"-")+"\nI am a: "+val("qType")+"\nService needed: "+val("qNeed")+"\n\nProject: "+(val("qMsg")||"-");
+  }
+  function ok(){
+    if (!val("qName")){ var n=document.getElementById("fNote"); n.textContent="Please add your name first."; n.style.color="#C0392B"; document.getElementById("qName").focus(); return false; }
+    return true;
+  }
+  document.getElementById("sendWa").addEventListener("click", function(){
+    if (ok()) window.open("https://wa.me/919452157274?text="+encodeURIComponent(message()), "_blank", "noopener");
+  });
+  document.getElementById("sendMail").addEventListener("click", function(){
+    if (ok()) location.href = "mailto:srconsultance01@gmail.com?subject="+encodeURIComponent("PEB project enquiry - "+val("qName"))+"&body="+encodeURIComponent(message());
+  });
+})();
+</script>
+</body>
+</html>
