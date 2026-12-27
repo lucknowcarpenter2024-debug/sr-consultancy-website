@@ -5,6 +5,7 @@ import { Icon } from "@/components/Icon";
 import { CtaBand, Faq, PageHero, SectionHead } from "@/components/ui";
 import { buildPageMetadata } from "@/lib/seo";
 import { locations } from "@/lib/seo-global";
+import { matrixServices } from "@/lib/seo-matrix";
 import { site } from "@/lib/site";
 
 export const generateStaticParams = () => locations.map((l) => ({ slug: l.slug }));
@@ -136,18 +137,32 @@ export default async function LocationDetailPage({ params }: { params: Promise<{
       </section>
 
       <section className="py-16">
-        <div className="wrap">
-          <SectionHead eyebrow="Other Regions" title="More Global Markets We Support" />
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {others.map((o) => (
-              <Link key={o.slug} href={`/locations/${o.slug}/`} className="card flex items-center justify-between p-5 hover:border-brand">
-                <div>
-                  <div className="text-xs text-slate-500">{o.region}</div>
-                  <div className="font-medium text-ink">{o.name}</div>
-                </div>
-                <Icon name="arrow" className="size-4 text-brand" stroke={2} />
-              </Link>
-            ))}
+        <div className="wrap space-y-12">
+          <div>
+            <SectionHead eyebrow="Specialized Services" title={`PEB & Detailing Services in ${loc.name}`} />
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {matrixServices.map((s) => (
+                <Link key={s.key} href={`/peb/${s.key}-${loc.slug}/`} className="card flex items-center justify-between p-4 hover:border-brand">
+                  <span className="text-sm font-medium text-ink">{s.shortName}</span>
+                  <Icon name="arrow" className="size-4 text-brand" stroke={2} />
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <SectionHead eyebrow="Other Regions" title="More Global Markets We Support" />
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {others.map((o) => (
+                <Link key={o.slug} href={`/locations/${o.slug}/`} className="card flex items-center justify-between p-5 hover:border-brand">
+                  <div>
+                    <div className="text-xs text-slate-500">{o.region}</div>
+                    <div className="font-medium text-ink">{o.name}</div>
+                  </div>
+                  <Icon name="arrow" className="size-4 text-brand" stroke={2} />
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
       </section>
