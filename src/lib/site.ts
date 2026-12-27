@@ -25,6 +25,9 @@ export const nav = [
   {
     href: "/resources/", label: "Resources",
     children: [
+      { href: "/locations/", label: "Global Markets (USA, UAE, UK...)" },
+      { href: "/solutions/", label: "PEB Solutions" },
+      { href: "/blog/", label: "Engineering Blog" },
       { href: "/drawing-finder/", label: "Which drawings do I need?" },
       { href: "/resources/glossary/", label: "PEB glossary" },
       { href: "/resources/peb-vs-conventional/", label: "PEB vs conventional steel" },

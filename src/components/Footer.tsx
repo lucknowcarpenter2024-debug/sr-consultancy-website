@@ -19,12 +19,16 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h4 className="mb-4 text-white">Explore</h4>
+          <h4 className="mb-4 text-white">Explore &amp; Global</h4>
           <ul className="grid gap-2.5 text-[14.5px]">
             {[
-              ["/how-a-peb-is-built/", "How a PEB is built"], ["/building-types/", "Building types"], ["/process/", "Our process"],
-              ["/drawing-finder/", "Which drawings do I need?"], ["/resources/glossary/", "PEB glossary"], ["/resources/peb-vs-conventional/", "PEB vs conventional"],
-              ["/resources/brief-checklist/", "Brief checklist"], ["/faq/", "FAQ"], ["/about/", "About us"],
+              ["/locations/", "Global Markets"], ["/solutions/", "PEB Solutions"], ["/blog/", "Engineering Blog"],
+              ["/locations/usa/", "PEB Detailing USA"], ["/locations/uae/", "PEB Design UAE"],
+              ["/locations/saudi-arabia/", "PEB Design Saudi Arabia"], ["/locations/uk/", "Steel Detailing UK"],
+              ["/locations/australia/", "PEB Detailing Australia"], ["/how-a-peb-is-built/", "How a PEB is built"],
+              ["/building-types/", "Building types"], ["/process/", "Our process"],
+              ["/drawing-finder/", "Which drawings do I need?"], ["/resources/glossary/", "PEB glossary"],
+              ["/faq/", "FAQ"], ["/about/", "About us"],
             ].map(([h, l]) => <li key={h}><Link href={h} className="hover:text-brand">{l}</Link></li>)}
           </ul>
         </div>
