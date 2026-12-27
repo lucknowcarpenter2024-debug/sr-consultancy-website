@@ -513,6 +513,79 @@ export const solutions: SolutionPage[] = [
       { q: "Do you coordinate PEB steel with architectural glazing and ACP facades?", a: "Yes, we model facade sub-frames and clearances directly against the architect's drawings." },
     ],
   },
+  {
+    slug: "peb-design-company-near-me",
+    title: "PEB Design & Tekla Detailing Company Near You (Worldwide Remote Delivery)",
+    shortTitle: "PEB Company Near Me",
+    summary:
+      "Looking for a reliable PEB design consultant or Tekla steel detailer near you? SR Consultancy delivers fast, code-compliant engineering and shop drawings anywhere in the world—with local timezone overlap.",
+    keySpecs: [
+      "Instant digital delivery across USA, UAE, Saudi Arabia, UK, Australia, Canada, Singapore & India",
+      "Compliant with local regional codes: AISC, MBMA, Eurocode 3, BS 5950, AS 4100 & IS 800",
+      "Both Imperial (ft-in) and Metric (SI) drawing standards supported",
+      "Direct engineer access via WhatsApp, email & video calls for same-day revisions",
+    ],
+    deliverables: ["Local-Code GA & Anchor Bolt Plans", "Tekla 3D BIM / IFC Model", "Shop & Erection Drawings", "Complete MTO / BOQ"],
+    formats: ["PDF", "DWG", "IFC", "Tekla", "NC1", "DXF"],
+    faqs: [
+      { q: "How does remote PEB design work if we are in another country or city?", a: "Send your site dimensions, sketches, or STAAD file online. We deliver approval GA drawings within days and coordinate revisions live in your timezone." },
+      { q: "Can we start with a small pilot shed before a larger contract?", a: "Yes, many fabricators start with one warehouse or factory bay to verify our drawing quality and turnaround." },
+    ],
+  },
+  {
+    slug: "outsource-tekla-steel-detailing",
+    title: "Outsource Tekla Steel Detailing & Fabrication Drawings Worldwide",
+    shortTitle: "Outsource Tekla Detailing",
+    summary:
+      "Scale your fabrication shop capacity without adding fixed payroll. Outsource Tekla 3D modelling, connection detailing, single-part/assembly sheets, and CNC NC1 files to SR Consultancy.",
+    keySpecs: [
+      "40–60% lower engineering cost compared to in-house overhead",
+      "Custom title blocks, part prefixes & layer standards matched to your workshop",
+      "Clash-checked 3D Tekla models exported to IFC for pre-fabrication review",
+      "Strict NDA protection and dedicated project confidentiality",
+    ],
+    deliverables: ["Custom-Templated Shop Drawings", "Single-Part & Assembly Sheets", "Bolt, Weld & Cutting Lists", "DSTV (.nc1) & Plate DXF Files"],
+    formats: ["Tekla", "IFC", "NC1", "DXF", "DWG", "PDF"],
+    faqs: [
+      { q: "Can you use our company's exact Tekla drawing template and numbering system?", a: "Yes. Share your template or sample shop drawing once, and we match your numbering and title block." },
+    ],
+  },
+  {
+    slug: "hire-peb-structural-engineer",
+    title: "Hire Dedicated PEB Structural Engineer & Tekla Detailer",
+    shortTitle: "Hire PEB Engineer",
+    summary:
+      "Need dedicated PEB design and detailing capacity for ongoing tenders, warehouses, and industrial projects? Engage SR Consultancy on a per-project or monthly retainer basis.",
+    keySpecs: [
+      "Flexible per-project, per-MT, or dedicated monthly engineering engagement",
+      "Experienced team across STAAD.Pro, Tekla Structures, and AutoCAD",
+      "Fast turnaround for tender-stage MTO/BOQ estimation and GA proposals",
+      "Reliable revision support through erection handover",
+    ],
+    deliverables: ["Tender & Proposal GA Drawings", "Preliminary & Final Steel MTO", "Full Fabrication & Erection Packages", "RFI & Site Query Support"],
+    formats: ["PDF", "DWG", "IFC", "Excel BOQ"],
+    faqs: [
+      { q: "How quickly can a dedicated PEB detailer start on our project?", a: "Typically within 24 hours of confirming scope and receiving input drawings or loads." },
+    ],
+  },
+  {
+    slug: "peb-design-and-detailing-cost",
+    title: "PEB Structural Design & Steel Detailing Cost, Pricing & Turnaround",
+    shortTitle: "PEB Detailing Cost",
+    summary:
+      "Transparent, competitive pricing for PEB structural design support, GA drawings, Tekla 3D modelling, and shop fabrication packages—tailored to your tonnage, complexity, and timeline.",
+    keySpecs: [
+      "Clear fixed-scope quotes before work begins—no surprise hourly overruns",
+      "Quote options per sq.m / sq.ft, per metric ton (MT), or fixed project fee",
+      "GA & Anchor Bolt packages typically delivered in 2–4 working days",
+      "Full Tekla 3D + Shop Drawing turnaround matched to your fabrication schedule",
+    ],
+    deliverables: ["Itemized Scope & Fixed Quote", "Milestone Delivery Schedule", "Revision Policy Clarity", "Full Digital Drawing Package"],
+    formats: ["PDF", "DWG", "IFC", "NC1", "Excel"],
+    faqs: [
+      { q: "What do you need to give an accurate PEB detailing quote?", a: "Just share building length, width, eave height, crane loads (if any), location/design code, and which drawings you need." },
+    ],
+  },
 ];
 
 export const blogPosts: BlogPost[] = [

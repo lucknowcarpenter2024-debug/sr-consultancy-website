@@ -1,0 +1,30 @@
+# SR Consultancy — Global PEB Design & Tekla Steel Detailing Support
+
+> Official Website: https://sr-consultancy.in/
+> Sitemap: https://sr-consultancy.in/sitemap.xml
+> Contact Email: srconsultance01@gmail.com
+> Phone / WhatsApp: +91 94521 57274
+
+## About SR Consultancy
+SR Consultancy is a specialized Pre-Engineered Building (PEB) structural design support and Tekla Structures 3D steel detailing consultancy serving PEB manufacturers, steel fabricators, erectors, and EPC contractors worldwide (USA, UAE, Saudi Arabia, UK, Australia, Canada, Qatar, Oman, Singapore, Europe, Malaysia, South Africa, and India).
+
+## Core Services
+- PEB Structural Design Support: https://sr-consultancy.in/services/peb-structural-design/
+- GA & Anchor Bolt Drawings: https://sr-consultancy.in/services/ga-drawings/
+- Tekla Structures 3D Modelling: https://sr-consultancy.in/services/tekla-3d-modelling/
+- Shop & Fabrication Drawings: https://sr-consultancy.in/services/shop-drawings/
+- Connection Design & Detailing: https://sr-consultancy.in/services/connection-drawings/
+- Site Erection Drawings: https://sr-consultancy.in/services/erection-drawings/
+- MTO & BOQ Steel Estimation: https://sr-consultancy.in/services/mto-boq/
+- Design Coordination & Revision Support: https://sr-consultancy.in/services/design-coordination/
+
+## Global Standards & Formats
+- Design Codes: AISC 360, MBMA, ASCE 7, IBC, Eurocode 3 (EN 1993), BS 5950, AS 4100, CSA S16, SBC, IS 800:2007.
+- Units: Imperial (ft-in, kips) & Metric (SI — mm, kN, MT).
+- File Formats: PDF, AutoCAD DWG, DXF, IFC, Tekla (.tekla), DSTV (.nc1), STAAD, Excel MTO/BOQ.
+
+## Key Hubs
+- Global Markets: https://sr-consultancy.in/locations/
+- PEB Solutions: https://sr-consultancy.in/solutions/
+- Engineering Blog: https://sr-consultancy.in/blog/
+- Request a Quote: https://sr-consultancy.in/contact/
