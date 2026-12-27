@@ -3,12 +3,23 @@ import Link from "next/link";
 import { Icon } from "@/components/Icon";
 import { CtaBand, PageHero, SectionHead } from "@/components/ui";
 import { journey } from "@/lib/content";
+import { buildPageMetadata } from "@/lib/seo";
 import { services } from "@/lib/services";
 
-export const metadata: Metadata = {
-  title: "PEB Design & Detailing Services",
-  description: "PEB structural design support, GA and anchor bolt drawings, Tekla 3D modelling, shop, connection and erection drawings, MTO / BOQ and design coordination.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "Global PEB Design & Tekla Steel Detailing Services",
+  description:
+    "Worldwide PEB structural design support, GA and anchor bolt drawings, Tekla 3D modelling, shop, connection and erection drawings, MTO / BOQ, and design coordination.",
+  path: "/services",
+  keywords: [
+    "PEB design services worldwide",
+    "Tekla steel detailing outsourcing",
+    "PEB shop drawings",
+    "PEB GA drawings",
+    "connection design drawings",
+    "MTO BOQ steel detailing",
+  ],
+});
 
 export default function ServicesPage() {
   return (

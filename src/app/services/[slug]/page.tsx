@@ -5,6 +5,7 @@ import { DrawingSheet, type SheetKind } from "@/components/DrawingSheet";
 import { Icon } from "@/components/Icon";
 import { CtaBand, Faq, PageHero } from "@/components/ui";
 import { getService, services } from "@/lib/services";
+import { buildPageMetadata } from "@/lib/seo";
 import { site, waLink } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -13,7 +14,13 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const s = getService((await params).slug);
-  return s ? { title: s.title, description: s.intro.slice(0, 155) } : {};
+  if (!s) return {};
+  return buildPageMetadata({
+    title: s.title,
+    description: s.intro.slice(0, 155),
+    path: `/services/${s.slug}/`,
+    keywords: [s.title, "PEB detailing service", "worldwide steel detailing"],
+  });
 }
 
 const SHEET: Record<string, SheetKind> = {
@@ -32,7 +39,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
   const schema = {
     "@context": "https://schema.org", "@type": "Service", name: s.title, description: s.intro,
-    provider: { "@type": "ProfessionalService", name: site.name, telephone: site.phone }, areaServed: "India",
+    provider: { "@type": "ProfessionalService", name: site.name, telephone: site.phone }, areaServed: "Worldwide",
   };
 
   return (

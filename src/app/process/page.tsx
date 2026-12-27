@@ -3,11 +3,19 @@ import Link from "next/link";
 import { Icon } from "@/components/Icon";
 import { CtaBand, PageHero, SectionHead } from "@/components/ui";
 import { processSteps } from "@/lib/content";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "How We Work: Our PEB Detailing Process",
-  description: "From your brief to final shop and erection drawings: scope, design and model, approval drawings, revisions and site support.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "How We Work: Global PEB Design & Detailing Process",
+  description:
+    "From your brief to final shop and erection drawings for global fabrication teams: scope, 3D model, approval drawings, revisions, and site support.",
+  path: "/process",
+  keywords: [
+    "PEB detailing workflow",
+    "steel detailing outsourcing process",
+    "Tekla approval and shop drawings",
+  ],
+});
 
 const promises = [
   { icon: "chat", t: "One point of contact", d: "One person follows your project from brief to handover." },

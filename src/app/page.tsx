@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { BuildJourney } from "@/components/BuildJourney";
 import { BuildingShape } from "@/components/BuildingShape";
@@ -5,8 +6,17 @@ import { Icon } from "@/components/Icon";
 import { AudienceTabs, DeliverablesShowcase } from "@/components/Interactive";
 import { CtaBand, Faq, SectionHead } from "@/components/ui";
 import { buildingTypes, faqs, processSteps } from "@/lib/content";
+import { buildPageMetadata } from "@/lib/seo";
 import { services } from "@/lib/services";
 import { waLink } from "@/lib/site";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: "SR Consultancy | Global PEB Design & Tekla Steel Detailing Support",
+  description:
+    "Worldwide PEB structural design support, Tekla Structures 3D modelling, GA & anchor bolt plans, shop fabrication, connection and erection drawings, and MTO / BOQ deliverables.",
+  path: "/",
+  absoluteTitle: true,
+});
 
 export default function Home() {
   return (

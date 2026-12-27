@@ -1,12 +1,20 @@
 import type { Metadata } from "next";
 import { CtaBand, Faq, PageHero } from "@/components/ui";
 import { faqs } from "@/lib/content";
+import { buildPageMetadata } from "@/lib/seo";
 import { services } from "@/lib/services";
 
-export const metadata: Metadata = {
-  title: "FAQ: PEB Design & Detailing",
-  description: "Answers about quotes, software, file formats, revisions, privacy and working with SR Consultancy on PEB projects.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "FAQ: Global PEB Design & Tekla Detailing",
+  description:
+    "Answers about international PEB detailing quotes, Tekla & STAAD software, IFC/DWG/DXF/NC file formats, revisions, NDA privacy, and working with SR Consultancy.",
+  path: "/faq",
+  keywords: [
+    "PEB detailing FAQ",
+    "Tekla deliverables format IFC NC",
+    "outsource steel detailing FAQ",
+  ],
+});
 
 export default function FaqPage() {
   const serviceFaqs = services.flatMap((s) => s.faqs);

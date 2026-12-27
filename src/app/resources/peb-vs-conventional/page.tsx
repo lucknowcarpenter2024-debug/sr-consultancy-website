@@ -2,11 +2,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaBand, PageHero } from "@/components/ui";
 import { comparison } from "@/lib/content";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "PEB vs Conventional Steel Buildings",
-  description: "How pre-engineered buildings compare with conventional steel buildings in design, steel weight, building time, spans, extension and drawings.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "PEB vs Conventional Steel Buildings: Engineering Comparison",
+  description:
+    "Compare pre-engineered buildings (PEB) with conventional structural steel in design, steel weight, construction speed, clear spans, expansion, and detailing drawings.",
+  path: "/resources/peb-vs-conventional",
+  keywords: [
+    "PEB vs conventional steel",
+    "pre-engineered building comparison",
+    "PEB structural steel benefits",
+  ],
+});
 
 export default function VsPage() {
   return (

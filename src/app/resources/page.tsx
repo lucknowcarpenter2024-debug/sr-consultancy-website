@@ -2,11 +2,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Icon } from "@/components/Icon";
 import { CtaBand, PageHero } from "@/components/ui";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "PEB Resources & Free Tools",
-  description: "Free PEB tools and guides: drawing finder, project brief checklist, PEB glossary, PEB vs conventional steel, and answers to common questions.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "PEB Engineering Resources & Free Detailing Tools",
+  description:
+    "Free PEB engineering tools and guides for global contractors and fabricators: drawing finder, project brief checklist, PEB glossary, PEB vs conventional steel, and FAQ.",
+  path: "/resources",
+  keywords: [
+    "PEB engineering resources",
+    "steel detailing tools",
+    "PEB brief checklist",
+  ],
+});
 
 const items = [
   { icon: "compass", href: "/drawing-finder/", t: "Which drawings do I need?", d: "Four questions, one suggested drawing set for your project.", tag: "Tool" },

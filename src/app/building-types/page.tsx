@@ -3,11 +3,21 @@ import Link from "next/link";
 import { BuildingShape } from "@/components/BuildingShape";
 import { CtaBand, PageHero } from "@/components/ui";
 import { buildingTypes } from "@/lib/content";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "PEB Building Types We Design & Detail",
-  description: "Warehouses, factories, crane buildings, multi-span sheds, mezzanines, cold storage, showrooms and agri / poultry / sports sheds: what each one needs in design and detailing.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "PEB Building Types We Design & Detail Worldwide",
+  description:
+    "Warehouses, factories, EOT crane buildings, multi-span sheds, mezzanines, cold storage, showrooms, and industrial steel structures engineered for global projects.",
+  path: "/building-types",
+  keywords: [
+    "PEB warehouse design",
+    "industrial factory shed detailing",
+    "EOT crane building PEB",
+    "multi-span steel structure detailing",
+    "cold storage PEB design",
+  ],
+});
 
 export default function BuildingTypesPage() {
   return (

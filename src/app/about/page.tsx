@@ -3,12 +3,16 @@ import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "@/components/Icon";
 import { CtaBand, PageHero, SectionHead } from "@/components/ui";
+import { buildPageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "About SR Consultancy",
-  description: "SR Consultancy is a Lucknow-based PEB design and detailing support team for manufacturers, contractors, fabricators and construction companies.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "About SR Consultancy — Global PEB Design & Detailing Partner",
+  description:
+    "SR Consultancy provides PEB design and Tekla steel detailing support for manufacturers, contractors, fabricators and engineering teams worldwide.",
+  path: "/about/",
+  image: "/images/tekla-screen.webp",
+});
 
 const values = [
   { icon: "check", t: "Right the first time", d: "We check our drawings before they leave, because a mistake on paper costs far less than one on site." },

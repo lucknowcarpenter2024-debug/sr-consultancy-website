@@ -2,11 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { QuoteWizard } from "@/components/Interactive";
 import { ContactLines, PageHero } from "@/components/ui";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact & Get a Quote",
-  description: "Get a quote for PEB design and detailing support. Call or WhatsApp +91 94521 57274, or email srconsultance01@gmail.com.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "Contact & Get a PEB Detailing Quote Worldwide",
+  description:
+    "Request a quote for global PEB structural design support and Tekla steel detailing. Call or WhatsApp +91 94521 57274, or email srconsultance01@gmail.com.",
+  path: "/contact",
+  keywords: [
+    "PEB detailing quote",
+    "hire Tekla steel detailer",
+    "outsource PEB engineering",
+    "SR Consultancy contact",
+  ],
+});
 
 export default function ContactPage() {
   return (

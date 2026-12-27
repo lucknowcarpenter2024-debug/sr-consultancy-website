@@ -3,12 +3,20 @@ import Link from "next/link";
 import { PrintButton } from "@/components/Interactive";
 import { CtaBand, PageHero } from "@/components/ui";
 import { briefChecklist } from "@/lib/content";
+import { buildPageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "PEB Project Brief Checklist",
-  description: "Everything to send for a fast, accurate PEB design and detailing quote: building size, loads, openings, drawings needed and timeline.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "PEB Project Brief Checklist for Fast Detailing Quotes",
+  description:
+    "Everything to send for a fast, accurate global PEB design and Tekla detailing quote: building dimensions, design codes, crane loads, openings, and deliverables.",
+  path: "/resources/brief-checklist",
+  keywords: [
+    "PEB project brief checklist",
+    "PEB detailing RFP checklist",
+    "Tekla detailing input requirements",
+  ],
+});
 
 export default function ChecklistPage() {
   return (

@@ -3,11 +3,20 @@ import Link from "next/link";
 import { BuildJourney } from "@/components/BuildJourney";
 import { CtaBand, PageHero, SectionHead } from "@/components/ui";
 import { journey } from "@/lib/content";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "How a PEB Is Built, Step by Step",
-  description: "Scroll to watch a pre-engineered steel building go up: anchor bolts, columns, rafters, bracing, purlins and girts, sheeting and handover, and the drawings each stage needs.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "How a Pre-Engineered Building (PEB) Is Built, Step by Step",
+  description:
+    "Interactive guide to how a pre-engineered steel building goes up: anchor bolts, columns, rafters, bracing, purlins and girts, sheeting, and handover drawings.",
+  path: "/how-a-peb-is-built",
+  keywords: [
+    "how a PEB is built",
+    "pre-engineered steel building erection",
+    "PEB anchor bolt plan",
+    "PEB construction stages",
+  ],
+});
 
 const parts = [
   { name: "Primary frame", what: "Columns and rafters joined into portal frames. They carry everything else.", tip: "Tapered members put steel only where forces are large, which saves weight." },
